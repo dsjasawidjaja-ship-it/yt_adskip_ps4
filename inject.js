@@ -1,3 +1,4 @@
+MediaSource.isTypeSupported = (t) => !/av01/i.test(t);
 (function(){
   if (window.__MH_SPONSORBLOCK_LOADED) { return; }
   window.__MH_SPONSORBLOCK_LOADED = true;
