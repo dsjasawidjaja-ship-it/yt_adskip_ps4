@@ -1,4 +1,4 @@
-extern "C" void sys_proc_rw(uint64_t Address, void *Data, uint64_t Length);
+extern "C" void sys_proc_rw(unsigned long Address, void *Data, unsigned long Length);
 #include <stdint.h>
 #include <stddef.h>
 #include <string.h>
