@@ -1,5 +1,3 @@
-MediaSource.isTypeSupported = (t) => !/av01/i.test(t);
-navigator.mediaCapabilities.decodingInfo = (c) => Promise.resolve({supported: !/av01/i.test(JSON.stringify(c))});
 (function(){
   if (window.__MH_SPONSORBLOCK_LOADED) { return; }
   window.__MH_SPONSORBLOCK_LOADED = true;
