@@ -248,7 +248,12 @@ extern "C" s32 attr_public plugin_load(s32, const char**) {
       module_size = moduleInfo.segmentInfo[0].size;
     }
   }
-
+extern "C" void sys_proc_rw(uint64_t Address, void *Data, uint64_t Length);
+if (moduleInfo.segmentInfo[1].address && moduleInfo.segmentInfo[1].size) {
+    uint8_t *av = pattern_scan((uint64_t)moduleInfo.segmentInfo[1].address, moduleInfo.segmentInfo[1].size, "61 76 30 31");
+    if (av) sys_proc_rw((uint64_t)av, (void*)"av99", 4);
+}
+  
   // Find HTMLScriptExecute using pattern scan
   uint64_t html_execute_addr = 0;
   if (module_base && module_size) {
